@@ -7,6 +7,14 @@ import { Footer } from "@/components/Footer";
 import { ArrowLeft, Clock, Calendar } from "lucide-react";
 
 const RELATED_TOOLS: Record<string, { label: string; href: string; desc: string }[]> = {
+  "h1b-100k-fee-status": [
+    { label: "H-1B Deadline Tracker", href: "/h1b-renewal-tracker", desc: "Policy keeps moving — track your I-797, I-94 and visa stamp dates automatically." },
+    { label: "Start tracking free", href: "/signup", desc: "Get reminders at 180, 90, 60, 30 and 7 days before every H-1B deadline." },
+  ],
+  "h1b-weighted-lottery-explained": [
+    { label: "F-1 OPT Tracker", href: "/f1-opt-tracker", desc: "Track your OPT end date and STEM OPT window between lottery attempts." },
+    { label: "STEM OPT Calculator", href: "/stem-opt-calculator", desc: "See how many lottery seasons your OPT and STEM OPT runway covers." },
+  ],
   "h1b-renewal-timeline": [
     { label: "H-1B Deadline Tracker", href: "/h1b-renewal-tracker", desc: "Track your H-1B renewal countdown automatically." },
     { label: "Start tracking free", href: "/signup", desc: "Add your I-797 and get reminders at 180, 90, 60, 30, and 7 days." },
@@ -160,7 +168,7 @@ Filing earlier than 180 days is not allowed and will result in rejection. Filing
 
 ## Important 2025 Update: The Automatic Extension Was Removed
 
-For years, filing a timely renewal in an eligible category gave you an **automatic extension of up to 540 days** while USCIS processed your new card. **That changed on October 30, 2025.** DHS issued an interim final rule removing the automatic extension for EAD renewals filed on or after that date.
+For years, filing a timely renewal in an eligible category gave you an **automatic extension of up to 540 days** while USCIS processed your new card. **That changed on October 30, 2025.** DHS removed the automatic extension for EAD renewals filed on or after that date, and a final rule published in October 2026 made the change permanent.
 
 What this means now:
 
@@ -281,7 +289,7 @@ Save your I-797C receipt notices. Respond to any RFE immediately. Monitor your c
 
 Here is the single most important change to understand about H-4 EAD renewal.
 
-Historically, a timely-filed H-4 EAD renewal could qualify for an **automatic extension of up to 540 days** while USCIS processed the new card. **That ended on October 30, 2025.** DHS removed the automatic extension for EAD renewals filed on or after that date via an interim final rule, and H-4 (category C26) is **not** one of the exceptions. (The exceptions are renewals timely filed before Oct 30, 2025; STEM OPT; and certain FRN-extended TPS categories — H-4 is none of these.)
+Historically, a timely-filed H-4 EAD renewal could qualify for an **automatic extension of up to 540 days** while USCIS processed the new card. **That ended on October 30, 2025.** DHS removed the automatic extension for EAD renewals filed on or after that date (an interim rule later finalized without changes in October 2026), and H-4 (category C26) is **not** one of the exceptions. (The exceptions are renewals timely filed before Oct 30, 2025; STEM OPT; and certain FRN-extended TPS categories — H-4 is none of these.)
 
 What this means for H-4 spouses now: if you file your renewal on or after October 30, 2025, you generally get **no automatic bridge** — your new EAD must be **approved** before your current one expires, or you must stop working until it is. On top of that, the long-standing H-4 rule still applies: your H-4 EAD can never outlive your **H-4 I-94** status regardless.
 
@@ -340,10 +348,152 @@ That dual-deadline tracking is exactly what trips people up, and exactly what Du
       { q: "Can my H-4 EAD work authorization continue if my H-4 status expires?", a: "No. The H-4 EAD and any automatic extension end when your H-4 I-94 expires. You must keep your H-4 status valid for the EAD to remain effective." },
     ],
   },
+  "h1b-100k-fee-status": {
+    title: "Is the $100,000 H-1B Fee Still in Effect? Status as of November 2026",
+    description: "The $100,000 H-1B fee is not being collected: two federal courts have blocked it, even though it was extended to September 2027. Here's the full timeline, who it would cover, and the separate $103,265 fee DHS has proposed.",
+    date: "November 29, 2026",
+    readTime: "8 min",
+    category: "H-1B",
+    content: `
+The $100,000 H-1B fee has been announced, collected, struck down, briefly revived, struck down again, and extended — all within about a year. If you are an H-1B worker, an F-1 student hoping to switch to H-1B, or someone abroad with a job offer, here is where things actually stand.
+
+## Quick Answer
+
+**As of November 29, 2026, employers are not required to pay the $100,000 H-1B fee.** A federal court in Massachusetts vacated the fee policy on **June 8, 2026**, and an appeals court refused to pause that ruling on **July 24, 2026**. A September 2026 proclamation extended the fee through **September 21, 2027**, but a federal court in California blocked both the original and the extended version in **late September / October 1, 2026**. The government is still appealing, so this can change with little notice. Separately, DHS has **proposed** a different **$103,265 fee** on every cap-subject H-1B petition — that is not in effect either.
+
+## Current Status at a Glance
+
+| Item | Status (Nov 29, 2026) |
+|---|---|
+| $100,000 fee (Proclamation, Sept 2025) | **Blocked** — vacated by court order |
+| Extension to Sept 21, 2027 (Proclamation, Sept 2026) | **Blocked** — preliminary injunction |
+| Proposed $103,265 cap-petition fee | **Proposed only** — comments closed Sept 24, 2026 |
+| Normal USCIS H-1B filing fees | Still apply |
+
+## Timeline
+
+- **September 19, 2025:** A presidential proclamation requires a $100,000 payment for certain new H-1B petitions, effective **September 21, 2025**.
+- **Late 2025:** USCIS clarifies the fee targets beneficiaries **outside the US** who need consular notification. **Change-of-status petitions filed from inside the US — including F-1 students moving to H-1B — are exempt.** Existing H-1B holders and extensions are not covered.
+- **June 8, 2026:** The US District Court for the District of Massachusetts rules the fee unlawful and vacates the policy.
+- **June 12, 2026:** That ruling is temporarily paused, and USCIS briefly resumes requiring the fee.
+- **July 24, 2026:** The First Circuit Court of Appeals refuses to keep the pause in place. USCIS stops collecting the fee.
+- **August 25, 2026:** DHS publishes a **separate proposed rule** for a $103,265 fee on all cap-subject H-1B petitions.
+- **September 18, 2026:** A new proclamation extends the $100,000 requirement through **September 21, 2027**.
+- **September 30 – October 1, 2026:** A federal court in the Northern District of California blocks the policies implementing the fee — under both the original proclamation and the extension.
+
+## Who Would Have Paid It
+
+The $100,000 fee was aimed at **new H-1B petitions for workers outside the United States** who would get their visa through a US consulate. It did **not** apply to:
+
+- **F-1 students and others changing status inside the US** to H-1B
+- **H-1B extensions, amendments, or transfers** for people already in H-1B status
+- **Existing H-1B holders** re-entering the US on a valid visa
+
+If the courts eventually reinstate it, that same group — new hires abroad — is the one most affected.
+
+## The Separate $103,265 Proposed Fee
+
+Do not confuse the two. In **August 2026**, DHS proposed a new **$103,265 fee, payable at filing, for every cap-subject H-1B petition** — the petitions that come out of the annual lottery, **including master's-cap (advanced degree) cases**. Unlike the $100,000 fee, it would apply **whether the worker is inside or outside the US**, so F-1 students switching to H-1B would be covered. **Cap-exempt petitions** (universities, nonprofit research organizations, government research organizations) would not.
+
+It is **only a proposal**. The comment period closed on September 24, 2026. DHS must publish a final rule before anything changes, and legal challenges are widely expected. If finalized as proposed, it would hit **FY 2028 cap petitions filed in 2027**.
+
+## What This Means for You
+
+- **F-1 student in the FY 2028 lottery:** The $100,000 fee never applied to your change of status. The proposed $103,265 fee **would** — watch for a final rule before spring 2027 registration.
+- **Worker abroad with an H-1B offer:** You are the group the $100,000 fee targeted. Right now it is blocked, but your employer should plan for the possibility it returns.
+- **Current H-1B holder:** Neither fee affects your extension, transfer, or travel on a valid visa. Your bigger 2026 risk is **visa stamping delays** — plan any trip abroad well in advance.
+- **Employer or HR:** Track both the litigation and the proposed rule. A ruling or final rule can change your costs with little notice.
+
+## What to Do Now
+
+- **Don't pay or demand payment of the $100,000 fee** while court orders block it — but confirm with your attorney before filing.
+- **Keep every H-1B date tracked** — I-797 validity, I-94, visa stamp, and the 6-year limit. Policy is moving fast; your own deadlines are the part you control.
+- **Re-check this page before you file.** We update it when the status changes.
+
+DueVisa tracks every date on your H-1B — petition validity, I-94, visa stamp, grace period — and reminds you at 180, 90, 60, 30 and 7 days. Start tracking free at duevisa.com.
+
+*Last verified: November 29, 2026. Sources: court orders and USCIS guidance as reported by university international offices and immigration law firms; DHS proposed rule 91 FR 54817 (Aug 25, 2026). This article is general information, not legal advice — consult a licensed immigration attorney about your case.*
+    `,
+    faqs: [
+      { q: "Is the $100,000 H-1B fee still in effect?", a: "No. As of November 29, 2026, the fee is not being collected. A Massachusetts federal court vacated it on June 8, 2026, an appeals court let that ruling stand on July 24, 2026, and a California federal court blocked the September 2026 extension. The government is appealing, so check for updates before filing." },
+      { q: "Does the $100,000 fee apply to F-1 students changing to H-1B?", a: "No. USCIS said the $100,000 fee does not apply to change-of-status petitions filed from inside the US, which includes F-1 students moving to H-1B. However, the separate proposed $103,265 fee would apply to all cap-subject petitions, including change of status, if it is finalized." },
+      { q: "What is the $103,265 H-1B fee?", a: "It is a proposed DHS rule published August 25, 2026 that would add a $103,265 fee, payable at filing, to every cap-subject H-1B petition, including master's-cap cases. Cap-exempt petitions would not pay it. It is not in effect; DHS must issue a final rule first." },
+      { q: "Does the fee affect H-1B extensions or transfers?", a: "No. The $100,000 fee targeted new petitions for workers outside the US. Extensions, amendments and transfers for people already in H-1B status were not covered, and the proposed $103,265 fee targets cap-subject (lottery) petitions only." },
+      { q: "Could the $100,000 fee come back?", a: "Yes, possibly. The government is appealing the court decisions, and the extended proclamation runs through September 21, 2027. If an appeals court reverses the rulings, USCIS could resume collecting it with little notice." },
+    ],
+  },
+  "h1b-weighted-lottery-explained": {
+    title: "The Weighted H-1B Lottery Explained: Your Odds by Wage Level (FY 2028)",
+    description: "The H-1B lottery is no longer random. Higher wage levels get up to 4 entries. Here's how weighted selection works, what the first year's results showed, and how to prepare for the FY 2028 registration in spring 2027.",
+    date: "November 29, 2026",
+    readTime: "9 min",
+    category: "H-1B",
+    content: `
+For years the H-1B lottery was pure chance: every registration had the same odds. **That ended in 2026.** The FY 2027 lottery was the first run under a **wage-weighted** system, and the FY 2028 lottery in spring 2027 will use it too. If you are on OPT or STEM OPT hoping to get picked, your salary now directly changes your odds.
+
+## Quick Answer
+
+Under a DHS final rule effective **February 27, 2026**, each H-1B registration is entered into the selection pool **one to four times** depending on the offered salary's **Department of Labor wage level**: **Level IV = 4 entries, Level III = 3, Level II = 2, Level I = 1.** Everyone can still be selected, but higher-paid roles are picked far more often. The wage level is the **highest OEWS level the offered salary meets or exceeds** for the job's occupation code and work location. Being selected still doesn't guarantee approval — the full petition must qualify.
+
+## How Weighted Selection Works
+
+- **One pool, weighted entries.** Each unique beneficiary still gets one registration (the beneficiary-centric rule from 2024 stays). The weighting only changes how many "tickets" that registration gets.
+- **Wage level comes from DOL data.** The employer picks the occupation (SOC code) and work location, then the highest **OEWS wage level (I–IV)** that the offered salary equals or exceeds.
+- **Salary, not job title, drives it.** Two people in the same role get different entries if their offers fall at different wage levels.
+- **Both caps use it.** The weighting applies to the regular cap and the 20,000 US master's (advanced degree) cap.
+- **The petition must match.** If the selected petition later shows a lower wage than the registration claimed, expect scrutiny or denial.
+
+| Wage Level | Typical profile | Lottery entries |
+|---|---|---|
+| Level I | Entry level, close supervision | 1 |
+| Level II | Qualified, some experience | 2 |
+| Level III | Experienced, works independently | 3 |
+| Level IV | Fully competent, senior or specialized | 4 |
+
+## What the First Weighted Lottery Showed (FY 2027)
+
+The FY 2027 registration ran in **March 2026**, and USCIS announced on **March 31, 2026** that it had selected enough registrations to meet the cap. There was **no second round**. USCIS has not published a full breakdown by wage level, but projections and early law-firm data point the same way:
+
+| Wage Level | DHS projected selection rate | One law firm's actual FY 2027 rate |
+|---|---|---|
+| Level I | 15.3% | 24.5% |
+| Level II | 30.6% | 50.0% |
+| Level III | 45.9% | 69.2% |
+| Level IV | 61.2% | 65.2% |
+
+For comparison, the old random lottery selected roughly **25% (FY 2024), 29% (FY 2025) and 35% (FY 2026)** of eligible registrations — the same odds for everyone. Under the new system, **entry-level (Level I) registrations did worse than under the random lottery, while Level II and above did much better.** Overall registrations also fell, partly because of the $100,000 fee on hires from abroad, which pushed selection rates up.
+
+Firm-level numbers come from small samples and vary by firm; treat them as directional, not a guarantee.
+
+## How to Prepare for FY 2028 (Spring 2027)
+
+- **Check your wage level now.** Ask your employer which SOC code and work location they will use, then look up the OEWS levels for that combination on the DOL's FLC Data Center. Knowing whether you're Level I or II is the single most useful number this year.
+- **Talk about salary before registration.** A raise that crosses into the next wage level doubles (I → II) or adds 50% (II → III) to your entries. Employers decide this before the March registration.
+- **Watch the proposed $103,265 fee.** DHS has proposed a $103,265 fee on every cap-subject petition, including F-1 change-of-status cases. If finalized before the FY 2028 season, some employers may register fewer people. See our $100,000 fee status page for the latest.
+- **Count your lottery chances.** STEM OPT gives up to three years of OPT in total — potentially three lottery attempts. Track your OPT end date and cap-gap eligibility so you never fall out of status between tries.
+- **Know the cap-exempt routes.** Universities, affiliated nonprofits and nonprofit or government research organizations can sponsor H-1Bs without the lottery.
+- **Expect registration in March 2027.** USCIS usually opens registration in March, with results by the end of the month and petition filing from April 1. Watch USCIS for the official FY 2028 dates.
+
+## The Bottom Line
+
+The H-1B lottery now rewards higher pay. If you are early-career, your odds at Level I are lower than they were under the random system — so the time to plan salary, wage level and backup options is **before** the March 2027 registration, not after.
+
+DueVisa tracks your OPT end date, STEM OPT window, cap-gap period and H-1B start date, and reminds you before every deadline. Start tracking free at duevisa.com.
+
+*Last verified: November 29, 2026. Sources: DHS final rule, Weighted Selection Process for Registrants and Petitioners Seeking To File Cap-Subject H-1B Petitions (Dec 29, 2025); USCIS FY 2027 cap announcements; published law-firm selection data. This article is general information, not legal advice.*
+    `,
+    faqs: [
+      { q: "Is the H-1B lottery still random?", a: "No. Since the DHS final rule took effect on February 27, 2026, the H-1B lottery is weighted by wage level. Registrations get 1 to 4 entries depending on whether the offered salary meets DOL wage Level I, II, III or IV. Everyone can still be selected, but higher wage levels have better odds." },
+      { q: "How many lottery entries does each wage level get?", a: "Level IV gets 4 entries, Level III gets 3, Level II gets 2, and Level I gets 1. The level is the highest OEWS wage level the offered salary equals or exceeds for the job's occupation code and work location." },
+      { q: "What were the FY 2027 H-1B selection rates by wage level?", a: "USCIS has not released a full breakdown. DHS projected about 15% for Level I, 31% for Level II, 46% for Level III and 61% for Level IV. Early law-firm data showed higher actual rates, with Levels II and above well ahead of Level I." },
+      { q: "When is the FY 2028 H-1B registration?", a: "USCIS has not announced official dates yet. Registration has typically opened in March, with selection results by the end of March and cap petitions filed from April 1. Check USCIS for the FY 2028 announcement." },
+      { q: "Does being selected guarantee H-1B approval?", a: "No. Selection only lets your employer file the petition. The petition must still prove a specialty occupation, the employer relationship and all other requirements, and the wage on the petition must be consistent with the wage level used in the registration." },
+    ],
+  },
   "ead-540-day-automatic-extension": {
     title: "The 540-Day EAD Auto-Extension Ended in 2025 — What It Means Now",
-    description: "Big change: USCIS removed the automatic extension for EAD renewals filed on or after October 30, 2025. Most renewers must now wait for approval before working. Here's exactly what changed and what to do.",
-    date: "September 17, 2026",
+    description: "USCIS removed the automatic extension for EAD renewals filed on or after October 30, 2025, and made it permanent in October 2026. Most renewers must now wait for approval before working. Here's exactly what changed and what to do.",
+    date: "November 29, 2026",
     readTime: "10 min",
     category: "EAD",
     content: `
@@ -353,13 +503,13 @@ This guide explains exactly what changed, who is still covered, and what you mus
 
 ## Quick Answer
 
-On **October 30, 2025**, DHS published an interim final rule **ending the automatic extension** of work authorization for EAD renewals. If you file your renewal (Form I-765) **on or after October 30, 2025**, you generally will **not** receive an automatic extension — you must **wait for USCIS to approve** your renewal before you can keep working once your current card expires. Three groups are **not** affected: renewals **timely filed before October 30, 2025** (they keep their extension), **STEM OPT** EAD extensions for F-1 students, and certain **TPS** categories (A12/C19) extended by Federal Register notice. Because most renewers no longer have a cushion, filing as early as possible — up to 180 days before expiry — matters more than it ever did. Always confirm the current rule for your category on USCIS.gov.
+On **October 30, 2025**, DHS **ended the automatic extension** of work authorization for EAD renewals. If you file your renewal (Form I-765) **on or after October 30, 2025**, you generally will **not** receive an automatic extension — you must **wait for USCIS to approve** your renewal before you can keep working once your current card expires. Three groups are **not** affected: renewals **timely filed before October 30, 2025** (they keep their extension), **STEM OPT** EAD extensions for F-1 students, and certain **TPS** categories (A12/C19) extended by Federal Register notice. Because most renewers no longer have a cushion, filing as early as possible — up to 180 days before expiry — matters more than it ever did. Always confirm the current rule for your category on USCIS.gov.
 
 ## What Changed, and When
 
 Historically, filing a timely EAD renewal in an eligible category automatically extended your work authorization while USCIS processed the new card — a period that had grown to **up to 540 days** to absorb processing backlogs.
 
-That ended. On **October 30, 2025**, DHS published an **interim final rule removing the automatic extension** (published in the Federal Register; see USCIS guidance for details). The practical effect: for renewals filed on or after that date, **there is no automatic bridge** between your old card expiring and your new card being approved. If your EAD expires while your renewal is still pending, you generally must **stop working** until it is approved.
+That ended. On **October 30, 2025**, DHS published an **interim final rule removing the automatic extension**. In **October 2026**, USCIS published a **final rule** that kept the change exactly as written, so this is no longer a temporary measure. The practical effect: for renewals filed on or after that date, **there is no automatic bridge** between your old card expiring and your new card being approved. If your EAD expires while your renewal is still pending, you generally must **stop working** until it is approved.
 
 ## Who Is Still Covered
 
@@ -385,6 +535,12 @@ If you do not fall into one of these groups and you are filing now, **assume you
 - **Talk to your employer's HR early.** With no auto-extension, HR needs to understand that your ability to keep working depends on approval landing before your card expires.
 - **If your renewal will not be approved before your card expires,** consult a licensed immigration attorney about your options before your work authorization lapses.
 
+## Shorter Cards for Some Categories
+
+A second change compounds the first. From **December 5, 2025**, USCIS cut the maximum validity of EADs in several categories from **five years to 18 months** (or one year for some) — most notably **(c)(9) EADs for pending green card (adjustment of status) applicants**, plus refugee, asylee, asylum-applicant and parole-based categories. It applies to applications pending or filed on or after that date; cards already issued keep their printed dates. **F-1 (OPT/STEM OPT) and H-4 EADs are not affected.**
+
+Shorter cards plus no auto-extension means more renewals, each with no safety net. If you hold a (c)(9) EAD, expect to renew far more often than before — and file at the 180-day mark each time.
+
 ## A Note on Form I-9
 
 Under the old rule, your expired EAD plus a Form I-797C receipt notice could document continued authorization for I-9 purposes during the automatic-extension window. **For renewals filed on or after October 30, 2025, that no longer works** — a receipt notice alone does not extend your authorization. Your employer must reverify once your new EAD is approved. (The exceptions above — pre-Oct 30 filers, STEM OPT, and FRN-extended TPS — follow their own I-9 documentation rules.)
@@ -395,11 +551,11 @@ The 540-day automatic extension was one of the most valuable protections in US i
 
 That is exactly the problem DueVisa removes from your plate: add your EAD, and we remind you 180 days before it expires — the moment you should file now that there is no safety net — then again at 90, 60, 30, and 7 days. No spreadsheets, no missed windows, no assuming a cushion that no longer exists. Start tracking free at duevisa.com.
 
-*This article reflects the rule as of its update date. Immigration rules change — verify the current terms for your category on USCIS.gov, and consult a licensed immigration attorney for advice specific to your situation.*
+*Last verified: November 29, 2026. This article reflects the rule as of that date. Immigration rules change — verify the current terms for your category on USCIS.gov, and consult a licensed immigration attorney for advice specific to your situation.*
     `,
     faqs: [
       { q: "Is there still an automatic EAD extension in 2026?", a: "For most renewals, no. DHS removed the automatic extension for EAD renewals filed on or after October 30, 2025. If you file now, you generally must wait for USCIS to approve your renewal before you can keep working once your card expires. Renewals timely filed before October 30, 2025, STEM OPT extensions, and certain Federal-Register-extended TPS categories are not affected. Confirm your category on USCIS.gov." },
-      { q: "What happened to the 540-day EAD automatic extension?", a: "It was eliminated by a DHS interim final rule effective October 30, 2025. Renewals filed on or after that date do not receive the up-to-540-day automatic extension. Applications timely filed before that date keep the extension they qualified for under the old rule." },
+      { q: "What happened to the 540-day EAD automatic extension?", a: "It was eliminated by a DHS interim final rule effective October 30, 2025, and USCIS finalized that rule without changes in October 2026. Renewals filed on or after that date do not receive the up-to-540-day automatic extension. Applications timely filed before that date keep the extension they qualified for under the old rule." },
       { q: "Can I work while my EAD renewal is pending now?", a: "Generally only if you fall into an exception (you timely filed before Oct 30, 2025; you're on STEM OPT; or you have a TPS EAD extended by Federal Register notice). Otherwise, once your current card expires you must stop working until USCIS approves your renewal — which is why filing as early as possible, up to 180 days before expiry, is now critical." },
       { q: "Are STEM OPT students affected by the change?", a: "No. The removal of the automatic extension does not affect the separate extension available to F-1 STEM OPT EAD renewals, which follows its own rules." },
       { q: "What should I do differently now that the auto-extension is gone?", a: "File your renewal as early as USCIS allows (up to 180 days before expiry), check your category's current processing time before filing, track your case from the receipt notice, and talk to your employer's HR early. If approval won't land before your card expires, consult an immigration attorney." },
@@ -550,7 +706,7 @@ An Employment Authorization Document (EAD) is a physical card that gives you the
 
 ## The Most Important Change: The Automatic Extension Was Removed
 
-This is the biggest recent change for EAD holders. For years, filing a renewal before your EAD expired gave you an automatic extension of up to 540 days while your case was pending. **On October 30, 2025, DHS removed that automatic extension** for renewals filed on or after that date via an interim final rule.
+This is the biggest recent change for EAD holders. For years, filing a renewal before your EAD expired gave you an automatic extension of up to 540 days while your case was pending. **On October 30, 2025, DHS removed that automatic extension** for renewals filed on or after that date. The change began as an interim rule and was made permanent by a final rule in October 2026.
 
 If you file your renewal now, you generally must **wait for USCIS approval** before you can keep working once your card expires. The exceptions: renewals timely filed **before** October 30, 2025; **STEM OPT** EAD extensions; and certain **TPS** categories extended by Federal Register notice. Check the USCIS website or consult an attorney to confirm your situation.
 
@@ -1207,7 +1363,7 @@ You can file your H-4 EAD renewal up to **180 days before** your current EAD exp
 
 ## Important 2025 Update: No Auto-Extension for H-4 EAD
 
-For years, a timely H-4 EAD renewal could give you an automatic extension of up to 540 days while USCIS processed the new card. **DHS removed that automatic extension for renewals filed on or after October 30, 2025 via an interim final rule, and H-4 (C26) is not an exception.** If you file now, your new H-4 EAD generally must be **approved** before your current one expires, or you must stop working until it is. On top of that, the H-4 EAD can never outlive your **H-4 I-94** status. That's a double reason to file as early as possible (up to 180 days out) and to file I-539 (to extend H-4) together with your I-765.
+For years, a timely H-4 EAD renewal could give you an automatic extension of up to 540 days while USCIS processed the new card. **DHS removed that automatic extension for renewals filed on or after October 30, 2025 (finalized in October 2026), and H-4 (C26) is not an exception.** If you file now, your new H-4 EAD generally must be **approved** before your current one expires, or you must stop working until it is. On top of that, the H-4 EAD can never outlive your **H-4 I-94** status. That's a double reason to file as early as possible (up to 180 days out) and to file I-539 (to extend H-4) together with your I-765.
 
 ## Common H-4 EAD Renewal Mistakes
 
@@ -2184,6 +2340,19 @@ export function generateStaticParams() {
   return Object.keys(POSTS).map((slug) => ({ slug }));
 }
 
+function renderInline(text: string) {
+  const parts = text.split(/\*\*(.*?)\*\*/g);
+  return parts.map((part, pi) =>
+    pi % 2 === 1 ? (
+      <strong key={pi} className="text-primary font-semibold">
+        {part}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
 export default function BlogPostPage({ params }: BlogPostPageProps) {
   const post = POSTS[params.slug];
   if (!post) notFound();
@@ -2316,7 +2485,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                                 </th>
                               ) : (
                                 <td key={ci} className="py-2 px-3 text-secondary">
-                                  {cell.trim()}
+                                  {renderInline(cell.trim())}
                                 </td>
                               )
                             ))}
@@ -2334,7 +2503,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                     {items.map((item, ii) => (
                       <li key={ii} className="flex items-start gap-2 text-secondary">
                         <span className="text-forest dark:text-lime mt-1.5 flex-shrink-0">·</span>
-                        <span>{item.slice(2)}</span>
+                        <span>{renderInline(item.slice(2))}</span>
                       </li>
                     ))}
                   </ul>
@@ -2349,7 +2518,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         <span className="font-mono text-forest dark:text-lime font-bold text-sm mt-0.5 flex-shrink-0">
                           {ii + 1}.
                         </span>
-                        <span>{item.replace(/^\d+\.\s/, "")}</span>
+                        <span>{renderInline(item.replace(/^\d+\.\s/, ""))}</span>
                       </li>
                     ))}
                   </ol>

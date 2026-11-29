@@ -31,6 +31,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   const blogPosts = [
+    "h1b-100k-fee-status",
+    "h1b-weighted-lottery-explained",
     "h4-ead-renewal-checklist",
     "h1b-cap-gap-explained",
     "h1b-extension-beyond-6-years-ac21",
