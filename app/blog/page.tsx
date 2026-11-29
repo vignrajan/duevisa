@@ -13,6 +13,24 @@ export const metadata: Metadata = {
 
 const BLOG_POSTS = [
   {
+    slug: "h1b-100k-fee-status",
+    title: "Is the $100,000 H-1B Fee Still in Effect? Status as of November 2026",
+    description: "Blocked by two federal courts, even though it was extended to September 2027. The full timeline, who it covers, and the separate $103,265 fee DHS has proposed.",
+    date: "November 29, 2026",
+    readTime: "8 min",
+    category: "H-1B",
+    image: null,
+  },
+  {
+    slug: "h1b-weighted-lottery-explained",
+    title: "The Weighted H-1B Lottery Explained: Your Odds by Wage Level (FY 2028)",
+    description: "The H-1B lottery is no longer random — higher wage levels get up to 4 entries. How it works, what FY 2027 showed, and how to prepare for spring 2027.",
+    date: "November 29, 2026",
+    readTime: "9 min",
+    category: "H-1B",
+    image: null,
+  },
+  {
     slug: "h4-ead-renewal-checklist",
     title: "H-4 EAD Renewal Checklist: Every Document and Deadline (2026)",
     description: "A step-by-step H-4 EAD renewal checklist — every form, every supporting document, and every deadline, in the order you need them. Print it, check it off, and avoid a work gap.",
@@ -114,8 +132,8 @@ const BLOG_POSTS = [
   {
     slug: "ead-540-day-automatic-extension",
     title: "The 540-Day EAD Auto-Extension Ended in 2025 — What It Means Now",
-    description: "Big change: USCIS removed the automatic extension for EAD renewals filed on or after October 30, 2025. Most renewers must now wait for approval before working. Here's what changed and what to do.",
-    date: "September 17, 2026",
+    description: "USCIS removed the automatic extension for EAD renewals filed on or after October 30, 2025, and made it permanent in October 2026. Most renewers must now wait for approval before working.",
+    date: "November 29, 2026",
     readTime: "10 min",
     category: "EAD",
     image: null,

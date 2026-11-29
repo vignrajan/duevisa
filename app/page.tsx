@@ -284,7 +284,7 @@ export default function HomePage() {
           </div>
           {/* Footnote */}
           <p className="text-xs text-center mt-8" style={{ color: "var(--text-muted)" }}>
-            * &ldquo;0 days&rdquo; reflects the removal of the automatic EAD extension for most renewals filed on or after Oct 30, 2025 (DHS interim final rule). &ldquo;180 days&rdquo; per USCIS Form I-765 filing guidance. &ldquo;$3,000+&rdquo; based on publicly listed immigration attorney fee ranges.
+            * &ldquo;0 days&rdquo; reflects the removal of the automatic EAD extension for most renewals filed on or after Oct 30, 2025 (DHS rule, finalized October 2026). &ldquo;180 days&rdquo; per USCIS Form I-765 filing guidance. &ldquo;$3,000+&rdquo; based on publicly listed immigration attorney fee ranges.
           </p>
         </div>
       </section>
