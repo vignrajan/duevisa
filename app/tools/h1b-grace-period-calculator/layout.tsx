@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "H-1B Grace Period Calculator (60-Day Rule) — Free | DueVisa",
+  title: "H-1B Grace Period Calculator (60-Day Rule) — Free",
   description: "Free H-1B grace period calculator. Enter your last day of employment and I-94 expiry to find your exact 60-day grace period end date, days remaining, and your options after a layoff.",
   keywords: [
     "h1b grace period calculator",
